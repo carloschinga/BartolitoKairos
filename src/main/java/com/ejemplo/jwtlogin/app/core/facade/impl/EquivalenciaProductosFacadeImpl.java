@@ -153,9 +153,11 @@ public class EquivalenciaProductosFacadeImpl extends FacadeBase implements Equiv
 			JSONObject producto = listDTO.getJSONObject(i);
 			ProductoPreciosResponse response = new ProductoPreciosResponse();
 			response.setCodpro(producto.getString("codpro"));
+            response.setKairosId(producto.getString("kairos_id"));
 			response.setProducto(producto.getString("producto"));
 			response.setLaboratorio(producto.optString("laboratorio"));
 			response.setDci(producto.getString("dci"));
+            response.setPrecioKairosPVF(producto.optDouble("precio_kairos_pvf"));
 			response.setPrecioKairos(producto.optDouble("precio_kairos"));
 			response.setPrecioSanitas(producto.optDouble("precio_sanitas"));
 			response.setPrecioOtro1(producto.optDouble("precio_otro1"));
