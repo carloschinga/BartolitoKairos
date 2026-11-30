@@ -94,6 +94,7 @@ public class EquivalenciaProductosFacadeImpl extends FacadeBase implements Equiv
 			response.setLaboratoriosId(producto.getString("laboratorios_id"));
 			response.setLaboratorio(producto.getString("laboratorio"));
 			response.setPresentacionesId(producto.getString("presentaciones_id"));
+            response.setPresentacion(producto.getString("presentacion"));
 
 			if (producto.has("genericos") && !producto.isNull("genericos")) {
 			    response.setGenericos(producto.getString("genericos").toUpperCase());
@@ -131,6 +132,7 @@ public class EquivalenciaProductosFacadeImpl extends FacadeBase implements Equiv
 			response.setDespro(producto.getString("despro"));
 			response.setCodlab(producto.getString("codlab"));
 			response.setDeslab(producto.getString("deslab"));
+            response.setStkfra(producto.getInt("stkfra"));
 			response.setCodtip(producto.getString("codtip"));
 			response.setDestip(producto.getString("destip"));
 			response.setCodgen(producto.getString("codgen"));
