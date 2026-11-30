@@ -30,10 +30,12 @@ public class EquivalenciaProductosResponse implements Serializable {
     private UUID equivalenciaProductosId;
     private String codpro;
     private String despro;
+    private Integer stkfra;
     private String deslab;
     private String desgen;
     private String productosId;
     private String presentacionesId;
+    private String presentacion;
     private String kairosProducto;
     private String kairosLaboratorio;
     private String kairosGenerico;

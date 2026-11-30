@@ -72,11 +72,13 @@ public class EquivalenciaProductosRepository {
 
             r.setEquivalenciaProductosId(UUID.fromString(rs.getString("equivalencia_productos_id")));
             r.setCodpro(rs.getString("codpro"));
+            r.setStkfra(rs.getInt("stkfra"));
             r.setDespro(rs.getString("lolfar_producto"));
             r.setDeslab(rs.getString("lolfar_laboratorio"));
             r.setDesgen(rs.getString("lolfar_generico"));
             r.setProductosId(rs.getString("productos_id"));
             r.setPresentacionesId(rs.getString("presentaciones_id"));
+            r.setPresentacion(rs.getString("presentacion"));
             r.setKairosProducto(rs.getString("kairos_producto"));
             r.setKairosLaboratorio(rs.getString("kairos_laboratorio"));
             r.setKairosGenerico(rs.getString("kairo_generico"));
