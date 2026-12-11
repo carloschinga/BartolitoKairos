@@ -12,7 +12,7 @@ import lombok.Setter;
 @NoArgsConstructor
 public class EquivalenciaProductosResponse implements Serializable {
 	/**
-	* 
+	*
 	*/
 	private static final long serialVersionUID = 3341714187977058087L;
 
@@ -33,12 +33,15 @@ public class EquivalenciaProductosResponse implements Serializable {
     private Integer stkfra;
     private String deslab;
     private String desgen;
+    private Double precioLolfar;
     private String productosId;
     private String presentacionesId;
     private String presentacion;
     private String kairosProducto;
     private String kairosLaboratorio;
     private String kairosGenerico;
+    private Double precioKairosPVF;
+    private Double precioKairosPPS;
     private String estaequi;
 
 }

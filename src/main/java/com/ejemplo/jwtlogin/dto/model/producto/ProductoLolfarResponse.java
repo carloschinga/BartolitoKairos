@@ -1,6 +1,7 @@
 package com.ejemplo.jwtlogin.dto.model.producto;
 
 import java.io.Serializable;
+import java.math.BigDecimal;
 
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -25,5 +26,6 @@ public class ProductoLolfarResponse implements Serializable {
 	private String codgen;
 	private String desgen;
 	private String estado;
+    private Double precio;
 
 }
