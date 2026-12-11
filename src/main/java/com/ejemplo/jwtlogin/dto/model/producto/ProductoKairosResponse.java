@@ -1,6 +1,7 @@
 package com.ejemplo.jwtlogin.dto.model.producto;
 
 import java.io.Serializable;
+import java.math.BigDecimal;
 
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -23,6 +24,8 @@ public class ProductoKairosResponse implements Serializable {
 	private String presentacionesId;
     private String presentacion;
 	private String genericos;
+    private Double precioPVF;
+    private Double precioPPS;
 	private String estado;
     private String bart_kairos_productos_id;
 

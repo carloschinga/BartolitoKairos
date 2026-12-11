@@ -76,12 +76,15 @@ public class EquivalenciaProductosRepository {
             r.setDespro(rs.getString("lolfar_producto"));
             r.setDeslab(rs.getString("lolfar_laboratorio"));
             r.setDesgen(rs.getString("lolfar_generico"));
+            r.setPrecioLolfar(rs.getDouble("precio_lolfar"));
             r.setProductosId(rs.getString("productos_id"));
             r.setPresentacionesId(rs.getString("presentaciones_id"));
             r.setPresentacion(rs.getString("presentacion"));
             r.setKairosProducto(rs.getString("kairos_producto"));
             r.setKairosLaboratorio(rs.getString("kairos_laboratorio"));
-            r.setKairosGenerico(rs.getString("kairo_generico"));
+            r.setKairosGenerico(rs.getString("kairos_generico"));
+            r.setPrecioKairosPVF(rs.getDouble("precio_kairos_pvf"));
+            r.setPrecioKairosPPS(rs.getDouble("precio_kairos_pps"));
             r.setEstaequi(rs.getString("estaequi"));
 
             return r;
