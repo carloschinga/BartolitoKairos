@@ -33,8 +33,14 @@ public class WebSecurityConfig {
 			"/swagger-resources/**", "/swagger-ui.html", "/webjars/**", "/v3/api-docs.yaml", "/configuration/security",
 			"/v3/api-docs/**" };
 
-	private static final List<String> URL_ACCESS = List.of("http://127.0.0.1:5500", "http://localhost:3000",
-			"https://*.vercel.app", "http://localhost:8081", "http://localhost:8080", "http://localhost:8081/**", "http://localhost:5173/**");
+	private static final List<String> URL_ACCESS = List.of(
+			"http://127.0.0.1:5500",
+			"http://localhost:3000",
+			"http://localhost:5173",
+			"http://localhost:8080",
+			"http://localhost:8081",
+			"https://*.vercel.app"
+	);
 
 	@Bean
 	public SecureRandom secureRandom() {
